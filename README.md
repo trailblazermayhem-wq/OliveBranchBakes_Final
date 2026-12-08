@@ -1,32 +1,80 @@
-# Olive Branch Bakes — Phase 2
+# Olive Branch Bakes — Phase 3
 
-This Visual Studio Windows Forms project extends the supplied OliveBranchBakes project with a prototype
-solution structure and navigation plan.
 
-## Open the project
+# Project Overview
+Olive Branch Bakes is a C# Windows Forms application that helps a small bakery manage customer accounts, products, orders, and pickup scheduling.
+Customers can browse products, create accounts, place orders, choose pickup dates, and view their order history. Administrators can view orders and update their statuses.
 
-1. Extract the ZIP file to a normal folder (not inside another ZIP).
-2. Open `OliveBranchBakes.sln` in Visual Studio 2022.
-3. If Visual Studio asks to install a .NET workload, install **.NET desktop development**.
-4. Set `OliveBranchBakes` as the startup project if it is not already selected.
-5. Build the solution, then press **F5** to run it.
+## Features
+# Customer Features
+- Browse bakery products
+- Create an account and sign in
+- Add products to a cart
+- Select pickup dates and times
+- Add order notes
+- Review order totals
+- Submit orders
+- View order history
 
-The application opens to the Welcome Form. Use the buttons to move among the prototype screens.
-The customer ordering form is a nonfunctional layout preview; it does not save orders or process payments.
 
-## Visual Studio Designer
+# Administrator Features
+- Administrator login
+- View customer orders
+- Update order statuses
+- Refresh the order list
 
-Each Phase 2 screen in `Forms` has a code file and a paired `.Designer.cs` file. In Solution Explorer,
-expand a form's code file to see the Designer file, then right-click the main `.cs` file and select
-**View Designer**. If the designer reports an error, copy the first exception message (not only the stack
-trace) so it can be diagnosed accurately.
 
-## Submission notes
+# Business Rules
+- 15 regular bakery products and a seasonal King Cake
+- 24-hour standard preparation time
+- 48-hour preparation time for sourdough and designated yeast breads
+- Maximum 30-day advance scheduling
+- No pickups on Thanksgiving or December 25
+- Every 13th cookie or muffin is free
+- 8.5% sales tax
 
-Keep the `.sln`, `.csproj`, source files, and documentation. Do not include `.vs`, `bin`, or `obj` folders
-in the submission ZIP. See `Documentation/NavigationDiagram.md` and `Documentation/ArchitectureAndDesign.md`.
 
-## Scope boundary
+# Technologies Used
+- C#
+- Windows Forms
+- .NET
+- JSON data storage
+- GitHub
 
-Phase 2 provides structure, screen prototypes, and navigation only. Authentication, order persistence,
-product pricing, validation, and business workflows are reserved for later phases.
+
+# Project Structure
+Folders: 1. forms, 2. models, 3. services, 4. assets, 5. documentation
+Their purpose was 1. applicatio screens, 2. customer, product, and order classes
+3. application logic and operations, 4. images and resources, 5. project documentation
+
+# Main Services
+- AccountService – Customer registration and sign-in
+- BakeryDataService – Loads and saves data
+- BakeryProductCatalog – Provides bakery products
+- MenuService – Manages product availability
+- OrderService – Processes and manages orders
+- PricingService – Calculates order totals
+- SchedulingService – Checks pickup requirements
+- CurrentOrderSession – Maintains the current cart
+- FormNavigator – Handles screen navigation
+- BakeryTheme – Applies application styling
+
+
+# Data Storage and Security
+The application saves customer, product, and order information in JSON files. Customer passwords are protected using salted PBKDF2 password hashing.
+
+Administrator credentials are currently stored in the application code for demonstration purposes.
+
+# Documentation
+Additional documentation is available in the Documentation folder.
+- ArchitectureAndDesign.md – Explains the project structure and object-oriented design.
+- NavigationDiagram.md – Shows the application's screen navigation.
+
+# Testing
+The application was tested for product browsing, customer accounts, cart management, pricing calculations, pickup scheduling, order submission, data persistence, order history, and administrator status updates.
+
+# Future Improvements
+- Improve administrator login security
+- Add automated unit tests
+- Use database storage
+- Add administrative reporting features
