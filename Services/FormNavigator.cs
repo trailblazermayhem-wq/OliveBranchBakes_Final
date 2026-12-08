@@ -2,10 +2,8 @@ using OliveBranchBakes.Forms;
 
 namespace OliveBranchBakes.Services;
 
-/// <summary>
-/// Keeps one prototype instance of each screen and switches between them.
-/// This is navigation scaffolding, not business logic.
-/// </summary>
+//this keeps one prototype instance of each screen and switches between them
+//this is navigation scaffolding, not business logic
 public static class FormNavigator
 {
     private static readonly Dictionary<Type, Form> Screens = new();

@@ -62,8 +62,7 @@ namespace OliveBranchBakes.Forms
         this.cboProduct.Name = "cboProduct";
         this.cboProduct.Size = new System.Drawing.Size(420, 34);
         this.cboProduct.TabIndex = 3;
-        this.cboProduct.Items.AddRange(new object[] { "Cupcakes (dozen)", "Chocolate chip cookies (dozen)", "Sourdough loaf", "Seasonal pie", "Custom celebration cake" });
-        this.cboProduct.SelectedIndex = 0;
+       
         // lblQuantity
         this.lblQuantity.AutoSize = false;
         this.lblQuantity.Location = new System.Drawing.Point(30, 162);

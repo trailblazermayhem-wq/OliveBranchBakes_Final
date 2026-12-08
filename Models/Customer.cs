@@ -16,6 +16,9 @@ public class Customer
     //Phone stores the customer's phone number
     public string Phone {  get; set; } = string.Empty;
 
+    //FullName combines the customer's name for display purposes
+    public string FullName => Name;
+
     //PasswordHash stores the hashed password, never the the original password
     public string PasswordHash { get; set; } = string.Empty;
 

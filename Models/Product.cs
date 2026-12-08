@@ -19,12 +19,21 @@ public class Product
     //Price is the product price using decimal so there are accurate money calculations
     public decimal Price { get; set; }
 
-    //isSeasonal identifies whether or not the product is seasonal
-    public bool isSeasonal { get; set; }
+    //IsSeasonal identifies whether or not the product is seasonal
+    public bool IsSeasonal { get; set; }
+
+    //IsActive determines whether or not the product is currently available for odering
+    public bool IsActive { get; set; } = true;
+    
+    //IsAvailable allows products to be temporarily removed from ordering without deleting them
+    public bool IsAvailable { get; set; } = true;
 
     //SeasonStartDate is the first date the seasonal product can be ordered
     public DateOnly? SeasonStartDate { get; set; }
 
     //SeasonEndDate is the last date the prdouct can be ordered
     public DateOnly? SeasonEndDate { get; set; }
+
+    //identifies breads that require 48 hours of preparation
+    public bool RequiresExtendedLeadTime { get; set; } = false;
 }
